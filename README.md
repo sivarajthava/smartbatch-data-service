@@ -1,11 +1,11 @@
-# SmartBadge ADL Management Service
+# SmartBatch Data Management Service
 
-**SMARTBADGE ADL SERVICE** — Spring Modulith + MongoDB + Docker
+**SMARTBATCH DATA SERVICE** — Spring Modulith + MongoDB + Docker
 
 ## Architecture
 
 ```
-com.smartbadge.adl
+com.smartbadge.data
 ├── SmartBadgeApplication.java
 ├── shared/          [OPEN MODULE]  ApiResponse, GlobalExceptionHandler, OpenApiConfig
 ├── staff/           [MODULE]       Staff CRUD, Address management, Profile aggregation
